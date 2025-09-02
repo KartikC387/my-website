@@ -1,0 +1,282 @@
+<!DOCTYPE html> 
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Kartik Choudhary - Editor, Writer, and Tech Enthusiast. Creator of 'SHADOWBORN: THE BLOOD CALL.'" />
+  <meta name="author" content="Kartik Choudhary" />
+  <meta name="keywords" content="Editor, Writer, News Article Creator, Tech, Shadowborn, Blood Call" />
+  <title>Kartik Choudhary - Portfolio</title>
+  <link rel="icon" href="favicon.ico" type="image/x-icon">
+  <style>
+    /* === Theme Colors === */
+    :root {
+      --bg-dark: #0C0E1D;
+      --bg-card: #211F36;
+      --text-light: #E0E0E0;
+      --heading-pink: #FF81FF;
+      --link-aqua: #51FAAA;
+      --divider: #616083;
+    }
+
+    /* === Global Styles === */
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: var(--bg-dark);
+      color: var(--text-light);
+    }
+    .container {
+      max-width: 1000px;
+      margin: auto;
+      padding: 20px;
+    }
+    header, section, footer {
+      margin-bottom: 40px;
+    }
+    .profile-img {
+      width: 150px;
+      border-radius: 50%;
+      margin-top: 20px;
+      border: 3px solid var(--heading-pink);
+      box-shadow: 0 0 20px rgba(255,129,255,0.5);
+    }
+    .name {
+      font-size: 2.5rem;
+      margin: 10px 0;
+      color: var(--heading-pink);
+    }
+    .role {
+      font-size: 1.2rem;
+      color: #bbb;
+    }
+    .intro {
+      font-size: 1rem;
+      margin-top: 20px;
+      line-height: 1.6;
+    }
+    .highlight {
+      color: var(--link-aqua);
+    }
+    .divider {
+      border: 0;
+      height: 1px;
+      background: var(--divider);
+      margin: 40px 0;
+    }
+    .section-title {
+      font-size: 2rem;
+      margin-bottom: 20px;
+      color: var(--heading-pink);
+    }
+    .experience a, .social-links a, .email {
+      color: var(--link-aqua);
+      text-decoration: none;
+    }
+    .experience a:hover, .social-links a:hover, .email:hover {
+      color: var(--heading-pink);
+    }
+
+    /* === Skills === */
+    .skills-list {
+      list-style: none;
+      padding: 0;
+    }
+    .skills-list li {
+      background: var(--bg-card);
+      padding: 10px;
+      margin-bottom: 10px;
+      border-radius: 8px;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .skills-list li:hover {
+      transform: translateX(5px);
+      box-shadow: 0 0 10px rgba(81,250,170,0.4);
+    }
+
+    /* === Testimonials === */
+    .testimonials-section blockquote {
+      background: var(--bg-card);
+      padding: 20px;
+      border-left: 5px solid var(--heading-pink);
+      margin: 20px 0;
+      border-radius: 8px;
+      font-style: italic;
+    }
+
+    /* === Portfolio === */
+    .portfolio-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+    .portfolio-item {
+      text-align: center;
+      background: var(--bg-card);
+      padding: 15px;
+      border-radius: 12px;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+    .portfolio-item img {
+      width: 100%;
+      border-radius: 10px;
+      box-shadow: 0 0 15px rgba(0,0,0,0.5);
+      transition: transform 0.3s;
+    }
+    .portfolio-item:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 0 20px rgba(255,129,255,0.4);
+    }
+    .portfolio-item img:hover {
+      transform: scale(1.05);
+    }
+    .portfolio-item p {
+      margin-top: 10px;
+      font-size: 1rem;
+      color: var(--text-light);
+    }
+
+    /* === Button === */
+    .btn {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 10px 20px;
+      background: var(--heading-pink);
+      color: #fff;
+      border-radius: 5px;
+      text-decoration: none;
+      transition: all 0.3s;
+    }
+    .btn:hover {
+      background: var(--link-aqua);
+      color: #000;
+    }
+
+    /* === Footer === */
+    footer {
+      text-align: center;
+      padding: 20px;
+      font-size: 0.9rem;
+      color: #888;
+      border-top: 1px solid var(--divider);
+    }
+
+    /* === Video background === */
+    .video-background video {
+      position: absolute;
+      top: 0;
+      left: 0;
+      object-fit: cover;
+      width: 100%;
+      height: 100%;
+      z-index: -1;
+      opacity: 0.25;
+    }
+    header {
+      text-align: center;
+      position: relative;
+      padding: 100px 20px 50px;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <header>
+      <div class="video-background">
+        <video autoplay muted loop playsinline>
+          <source src="kartikvideo2.mp4" type="video/mp4" />
+        </video>
+      </div>
+      <div class="profile">
+        <img src="manuphoto.jpg" alt="Kartik Choudhary" class="profile-img" />
+      </div>
+      <h1 class="name">Kartik Choudhary</h1>
+      <p class="role">Editor | Writer | News Article Creator | Tech Enthusiast</p>
+      <p class="intro">
+        I am a passionate editor from Himachal Pradesh, India, focused on delivering personalized edits to clients even with limited resources. With over a year of experience in editing and content creation, I am committed to high-quality, customized solutions tailored to each client's needs. Pursuing a Master's degree in MSc IT after graduating from GADC Nurpur and schooling from GSSS Jassur. Currently working on my book titled <span class="highlight">“SHADOWBORN: <b>THE BLOOD CALL</b>”</span>.
+      </p>
+      <a href="KARTIK RESUME.pdf" download class="btn">Download Resume</a>
+    </header>
+
+    <section class="experience-section">
+      <hr class="divider" />
+      <h2 class="section-title">Experience</h2>
+
+      <article class="experience">
+        <h3>Editing for Client</h3>
+        <p><a href="https://zaydns.com/" target="_blank">Visit Client Website</a></p>
+
+        <h3>News + Meme Video Creation</h3>
+        <p><a href="https://www.instagram.com/thebuzzmantra" target="_blank">@thebuzzmantra on Instagram (140+ Videos)</a></p>
+
+        <h3>Current Book Project</h3>
+        <p>“SHADOWBORN: THE BLOOD CALL” — A thrilling story about emotions and power.</p>
+      </article>
+    </section>
+
+    <section class="skills-section">
+      <hr class="divider" />
+      <h2 class="section-title">Skills</h2>
+      <ul class="skills-list">
+        <li>Video Editing</li>
+        <li>Content Writing & News Article Creation</li>
+        <li>Social Media Management</li>
+        <li>Writer</li>
+        <li>Graphic Design</li>
+        <li>Poster Design</li>
+        <li>T-Shirt Design</li>
+      </ul>
+    </section>
+
+    <section class="testimonials-section">
+      <hr class="divider" />
+      <h2 class="section-title">Testimonials</h2>
+      <blockquote>
+        "Kartik's editing skills truly transformed our content. Professional, fast, and exactly what we needed!"
+        <cite> - Client at Zaydan</cite>
+      </blockquote>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section class="portfolio-section">
+      <hr class="divider" />
+      <h2 class="section-title">Portfolio</h2>
+      <div class="portfolio-grid">
+        <div class="portfolio-item">
+          <img src="Frame%2010.png" alt="Poster Design 1">
+          <p>Poster Design 1</p>
+        </div>
+        <div class="portfolio-item">
+          <img src="Frame%202147225883%20(1).jpg" alt="Poster Design 2">
+          <p>Poster Design 2</p>
+        </div>
+        <div class="portfolio-item">
+          <img src="Frame%202147225889.jpg" alt="Poster Design 3">
+          <p>Poster Design 3</p>
+        </div>
+        <div class="portfolio-item">
+          <img src="Frame%202147225890%20(1).png" alt="Poster Design 4">
+          <p>Poster Design 4</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section">
+      <hr class="divider" />
+      <h2 class="section-title">Contact</h2>
+      <p>Email me: <a href="mailto:kartikc835@gmail.com" class="email">kartikc835@gmail.com</a></p>
+      <p>Connect with me:</p>
+      <div class="social-links">
+        <a href="https://www.instagram.com/kartik_choudhary100/?utm_source=ig_web_button_share_sheet" target="_blank">Instagram</a> |
+        <a href="https://www.linkedin.com/in/kartik-choudhary-53a9062a2" target="_blank">LinkedIn</a>
+      </div>
+    </section>
+
+    <footer>
+      <p>© 2025 Kartik Choudhary. All rights reserved.</p>
+    </footer>
+  </div>
+</body>
+</html>
